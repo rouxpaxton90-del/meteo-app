@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌤️ Météo - Roux De Paxton</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- ===== TITRE ===== -->
+        <h1>🌤️ Météo en direct</h1>
+
+        <!-- ===== BOUTON THÈME (Mode sombre/clair) ===== -->
+        <div class="theme-toggle">
+            <button onclick="toggleTheme()" id="btnTheme">☀️ Mode clair</button>
+        </div>
+
+        <!-- ===== BARRE DE RECHERCHE ===== -->
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="ville" 
+                placeholder="Entrez une ville (ex: Paris, Londres, Antananarivo)"
+                autofocus
+            >
+            <button onclick="getMeteo()">🔍 Voir la météo</button>
+        </div>
+
+        <!-- ===== HISTORIQUE DES RECHERCHES ===== -->
+        <div id="historique" class="historique">
+            <!-- L'historique apparaîtra ici automatiquement -->
+        </div>
+
+        <!-- ===== RÉSULTATS ===== -->
+        <div id="resultat">
+            <!-- Les résultats apparaîtront ici -->
+            <div style="text-align: center; color: rgba(255,255,255,0.3); padding: 40px 0;">
+                <p style="font-size: 48px; margin-bottom: 10px;">🔍</p>
+                <p>Entrez une ville pour voir la météo</p>
+                <p style="font-size: 14px; margin-top: 10px;">Exemples : Paris, London, Antananarivo, Tokyo</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2024 RAZAFITSIALAINA Roux De Paxton</p>
+        <p>🌤️ Données météo par <a href="https://openweathermap.org/" target="_blank" rel="noopener noreferrer" style="color: rgba(255,255,255,0.3); text-decoration: none;">OpenWeatherMap</a></p>
+        <p style="font-size: 12px; margin-top: 5px; color: rgba(255,255,255,0.15);">
+            💡 Appuyez sur Entrée pour rechercher
+        </p>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
